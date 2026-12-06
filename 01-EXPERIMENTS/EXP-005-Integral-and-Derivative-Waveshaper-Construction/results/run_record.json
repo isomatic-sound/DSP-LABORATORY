@@ -1,0 +1,35 @@
+{
+  "algorithm_version": "1.0.0",
+  "experiment_id": "EXP-005",
+  "measurements_file": "measurements.json",
+  "measurements_sha256": "476012952e8b4e2a828eca7e52569641c9afc2a6be3e5afe4bb4d8a64a4f0a64",
+  "outputs": {
+    "spectrum-comparisons.svg": "08f4724cfb2e325c8e2be477a3696d1985e6574abc694753dcef7ab81fc10156",
+    "transfer-curves.svg": "4247dc8d4fa979e19df39322360c379225b45877c7bcb4939e8e3259a9392c1e",
+    "waveform-comparisons.svg": "88613492d8022c57d85a6cbdbd1d8e18d36f6c7f8c1e7fc4519627c5cfacc491"
+  },
+  "parameters": {
+    "audio_processing": "static mapping only; no clamping, normalization, DC removal, or filtering",
+    "differentiation_method": "central difference (G(x+h)-G(x-h))/(2h)",
+    "differentiation_step": 0.0001,
+    "frame_count": 4096,
+    "input_amplitude": 0.8,
+    "input_signals": [
+      "sine_100hz",
+      "sine_5000hz",
+      "triangle_220hz",
+      "sawtooth_220hz",
+      "white_noise_pcg32_seed999_stream54"
+    ],
+    "integration_method": "composite trapezoidal rule per endpoint, integral from 0 to x",
+    "integration_panels_per_endpoint": 512,
+    "sample_rate_hz": 48000,
+    "spectrum_method": "unwindowed real FFT, single-sided amplitude normalized by frame count",
+    "transfer_domain": [
+      -1.0,
+      1.0
+    ],
+    "transfer_points": 2001,
+    "white_noise_generator": "shared PCG32 XSH-RR 64/32, seed=999, stream=54"
+  }
+}

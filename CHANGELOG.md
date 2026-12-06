@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-06 — EXP-005 reference implementation and administrative template
+
+- Added the full EXP-005 research record and a small numerical reference with transfer, waveform, and spectrum plots plus error measurements.
+- Ran 9 computational tests successfully; no listening result is claimed.
+- Added the reusable implementation prompt template and linked it from the repository entry point.
+
 ## 2026-12-06 — Repository reorganized for permanent experiment IDs
 
 - Consolidated experiment status and implementation links in `00-ADMIN/EXPERIMENT-CATALOG.md`.

@@ -11,6 +11,7 @@ Experiments begin with a mathematical definition and a testable question. Hypoth
 - [Master experiment catalog](00-ADMIN/EXPERIMENT-CATALOG.md) — authoritative list, status, and implementation state for every experiment.
 - [Research methodology](00-ADMIN/RESEARCH-METHODOLOGY.md) — evidence and experiment workflow.
 - [Experiment template](00-ADMIN/EXPERIMENT-TEMPLATE.md) — reusable document structure.
+- [Implementation prompt template](00-ADMIN/IMPLEMENTATION-PROMPT-TEMPLATE.md) — standard instructions for implementing experiments.
 - [Naming conventions](00-ADMIN/NAMING-CONVENTIONS.md) — permanent IDs and the legacy FS migration.
 - [Shared mathematical references](02-SHARED-RESOURCES/MATHEMATICAL-REFERENCES/README.md).
 - [Shared DSP utilities](02-SHARED-RESOURCES/DSP-UTILITIES/README.md).

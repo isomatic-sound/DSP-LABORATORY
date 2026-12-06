@@ -1,0 +1,440 @@
+{
+  "algorithm_version": "1.0.0",
+  "experiment_id": "EXP-005",
+  "measurements": {
+    "sawtooth_220hz": {
+      "quadratic": {
+        "derivative_domain_error": {
+          "max_absolute": 3.333649245540471e-09,
+          "mean_absolute": 3.333297532166759e-09,
+          "root_mean_square": 3.3332975330352346e-09
+        },
+        "derivative_waveform_error": {
+          "max_absolute": 3.333477383016259e-09,
+          "mean_absolute": 3.333307879897642e-09,
+          "root_mean_square": 3.3333078802130524e-09
+        },
+        "integral_at_zero": 0.0,
+        "integration_domain_error": {
+          "max_absolute": 6.357828776226704e-07,
+          "mean_absolute": 1.5918417769642555e-07,
+          "root_mean_square": 2.4066376517894374e-07
+        },
+        "integration_waveform_error": {
+          "max_absolute": 3.2552083331638393e-07,
+          "mean_absolute": 8.226763034194357e-08,
+          "root_mean_square": 1.2376930665816691e-07
+        },
+        "output_statistics": {
+          "derivative": {
+            "dc_mean": 0.21536375333330787,
+            "peak_absolute": 0.6400000033331132,
+            "rms": 0.2878635010473828
+          },
+          "direct": {
+            "dc_mean": 0.21536375000000002,
+            "peak_absolute": 0.6400000000000001,
+            "rms": 0.2878634985536001
+          },
+          "integral": {
+            "dc_mean": 2.3438933595021523e-05,
+            "peak_absolute": 0.17066699218750003,
+            "rms": 0.06489088601861545
+          }
+        }
+      },
+      "sine": {
+        "derivative_domain_error": {
+          "max_absolute": 1.4025285377528007e-09,
+          "mean_absolute": 7.665370930703791e-10,
+          "root_mean_square": 8.707170147737808e-10
+        },
+        "derivative_waveform_error": {
+          "max_absolute": 1.19560950029296e-09,
+          "mean_absolute": 6.358436181037837e-10,
+          "root_mean_square": 7.253132436766041e-10
+        },
+        "integral_at_zero": 0.0,
+        "integration_domain_error": {
+          "max_absolute": 1.4613397070206702e-07,
+          "mean_absolute": 3.000339349322229e-08,
+          "root_mean_square": 4.956946098446604e-08
+        },
+        "integration_waveform_error": {
+          "max_absolute": 6.170518052073248e-08,
+          "mean_absolute": 1.2677384496124464e-08,
+          "root_mean_square": 2.0896895340529534e-08
+        },
+        "output_statistics": {
+          "derivative": {
+            "dc_mean": 0.0020973491158404536,
+            "peak_absolute": 0.7173560897039133,
+            "rms": 0.43516405476829506
+          },
+          "direct": {
+            "dc_mean": 0.002097349119336579,
+            "peak_absolute": 0.7173560908995228,
+            "rms": 0.43516405549360826
+          },
+          "integral": {
+            "dc_mean": 0.1042813075193113,
+            "peak_absolute": 0.3032932289476541,
+            "rms": 0.13854558692632052
+          }
+        }
+      }
+    },
+    "sine_100hz": {
+      "quadratic": {
+        "derivative_domain_error": {
+          "max_absolute": 3.333649245540471e-09,
+          "mean_absolute": 3.333297532166759e-09,
+          "root_mean_square": 3.3332975330352346e-09
+        },
+        "derivative_waveform_error": {
+          "max_absolute": 3.3335367799480764e-09,
+          "mean_absolute": 3.333291804239286e-09,
+          "root_mean_square": 3.3332918048978004e-09
+        },
+        "integral_at_zero": 0.0,
+        "integration_domain_error": {
+          "max_absolute": 6.357828776226704e-07,
+          "mean_absolute": 1.5918417769642555e-07,
+          "root_mean_square": 2.4066376517894374e-07
+        },
+        "integration_waveform_error": {
+          "max_absolute": 3.2552083331638393e-07,
+          "mean_absolute": 1.37618195278972e-07,
+          "root_mean_square": 1.8161592723948721e-07
+        },
+        "output_statistics": {
+          "derivative": {
+            "dc_mean": 0.3187829302671161,
+            "peak_absolute": 0.6400000033331132,
+            "rms": 0.3911528032892433
+          },
+          "direct": {
+            "dc_mean": 0.3187829269338244,
+            "peak_absolute": 0.6400000000000001,
+            "rms": 0.39115280057268537
+          },
+          "integral": {
+            "dc_mean": 0.004242812438156292,
+            "peak_absolute": 0.17066699218750003,
+            "rms": 0.09521923287653153
+          }
+        }
+      },
+      "sine": {
+        "derivative_domain_error": {
+          "max_absolute": 1.4025285377528007e-09,
+          "mean_absolute": 7.665370930703791e-10,
+          "root_mean_square": 8.707170147737808e-10
+        },
+        "derivative_waveform_error": {
+          "max_absolute": 1.1956501344556614e-09,
+          "mean_absolute": 7.874486908922698e-10,
+          "root_mean_square": 8.681091184601432e-10
+        },
+        "integral_at_zero": 0.0,
+        "integration_domain_error": {
+          "max_absolute": 1.4613397070206702e-07,
+          "mean_absolute": 3.000339349322229e-08,
+          "root_mean_square": 4.956946098446604e-08
+        },
+        "integration_waveform_error": {
+          "max_absolute": 6.170518052073248e-08,
+          "mean_absolute": 2.325791577914285e-08,
+          "root_mean_square": 3.237858945015793e-08
+        },
+        "output_statistics": {
+          "derivative": {
+            "dc_mean": 0.02746759762381403,
+            "peak_absolute": 0.7173560897039133,
+            "rms": 0.5208339503704477
+          },
+          "direct": {
+            "dc_mean": 0.027467597669598373,
+            "peak_absolute": 0.7173560908995228,
+            "rms": 0.5208339512385568
+          },
+          "integral": {
+            "dc_mean": 0.15312862605190275,
+            "peak_absolute": 0.3032932289476541,
+            "rms": 0.18705422220973542
+          }
+        }
+      }
+    },
+    "sine_5000hz": {
+      "quadratic": {
+        "derivative_domain_error": {
+          "max_absolute": 3.333649245540471e-09,
+          "mean_absolute": 3.333297532166759e-09,
+          "root_mean_square": 3.3332975330352346e-09
+        },
+        "derivative_waveform_error": {
+          "max_absolute": 3.333538889371823e-09,
+          "mean_absolute": 3.333292337292411e-09,
+          "root_mean_square": 3.3332923379549563e-09
+        },
+        "integral_at_zero": 0.0,
+        "integration_domain_error": {
+          "max_absolute": 6.357828776226704e-07,
+          "mean_absolute": 1.5918417769642555e-07,
+          "root_mean_square": 2.4066376517894374e-07
+        },
+        "integration_waveform_error": {
+          "max_absolute": 3.2552083331638393e-07,
+          "mean_absolute": 1.3810617631321596e-07,
+          "root_mean_square": 1.8193633111224137e-07
+        },
+        "output_statistics": {
+          "derivative": {
+            "dc_mean": 0.3198973226192401,
+            "peak_absolute": 0.6400000033331132,
+            "rms": 0.39184462629729466
+          },
+          "direct": {
+            "dc_mean": 0.3198973192859478,
+            "peak_absolute": 0.6400000000000001,
+            "rms": 0.39184462357605365
+          },
+          "integral": {
+            "dc_mean": 8.257645297991371e-05,
+            "peak_absolute": 0.17066699218750003,
+            "rms": 0.095387217102984
+          }
+        }
+      },
+      "sine": {
+        "derivative_domain_error": {
+          "max_absolute": 1.4025285377528007e-09,
+          "mean_absolute": 7.665370930703791e-10,
+          "root_mean_square": 8.707170147737808e-10
+        },
+        "derivative_waveform_error": {
+          "max_absolute": 1.19560950029296e-09,
+          "mean_absolute": 7.886560978473209e-10,
+          "root_mean_square": 8.696248311574832e-10
+        },
+        "integral_at_zero": 0.0,
+        "integration_domain_error": {
+          "max_absolute": 1.4613397070206702e-07,
+          "mean_absolute": 3.000339349322229e-08,
+          "root_mean_square": 4.956946098446604e-08
+        },
+        "integration_waveform_error": {
+          "max_absolute": 6.170518052073248e-08,
+          "mean_absolute": 2.3340269550144e-08,
+          "root_mean_square": 3.2435684022512056e-08
+        },
+        "output_statistics": {
+          "derivative": {
+            "dc_mean": 0.000475880556335609,
+            "peak_absolute": 0.7173560897039133,
+            "rms": 0.5217414486641673
+          },
+          "direct": {
+            "dc_mean": 0.0004758805571308196,
+            "peak_absolute": 0.7173560908995228,
+            "rms": 0.5217414495337921
+          },
+          "integral": {
+            "dc_mean": 0.15366364775317515,
+            "peak_absolute": 0.3032932289476541,
+            "rms": 0.18738513861343567
+          }
+        }
+      }
+    },
+    "triangle_220hz": {
+      "quadratic": {
+        "derivative_domain_error": {
+          "max_absolute": 3.333649245540471e-09,
+          "mean_absolute": 3.333297532166759e-09,
+          "root_mean_square": 3.3332975330352346e-09
+        },
+        "derivative_waveform_error": {
+          "max_absolute": 3.333491815915579e-09,
+          "mean_absolute": 3.333309128584957e-09,
+          "root_mean_square": 3.3333091288743817e-09
+        },
+        "integral_at_zero": 0.0,
+        "integration_domain_error": {
+          "max_absolute": 6.357828776226704e-07,
+          "mean_absolute": 1.5918417769642555e-07,
+          "root_mean_square": 2.4066376517894374e-07
+        },
+        "integration_waveform_error": {
+          "max_absolute": 3.2552083331638393e-07,
+          "mean_absolute": 8.160040163344897e-08,
+          "root_mean_square": 1.2333495709490474e-07
+        },
+        "output_statistics": {
+          "derivative": {
+            "dc_mean": 0.21372687833330917,
+            "peak_absolute": 0.640000003333252,
+            "rms": 0.2867163086579772
+          },
+          "direct": {
+            "dc_mean": 0.21372687500000004,
+            "peak_absolute": 0.6399999999999999,
+            "rms": 0.2867163061732445
+          },
+          "integral": {
+            "dc_mean": 0.00039929723034757083,
+            "peak_absolute": 0.17066699218749995,
+            "rms": 0.06466316132018672
+          }
+        }
+      },
+      "sine": {
+        "derivative_domain_error": {
+          "max_absolute": 1.4025285377528007e-09,
+          "mean_absolute": 7.665370930703791e-10,
+          "root_mean_square": 8.707170147737808e-10
+        },
+        "derivative_waveform_error": {
+          "max_absolute": 1.1956093892706576e-09,
+          "mean_absolute": 6.324112166907376e-10,
+          "root_mean_square": 7.225819723742874e-10
+        },
+        "integral_at_zero": 0.0,
+        "integration_domain_error": {
+          "max_absolute": 1.4613397070206702e-07,
+          "mean_absolute": 3.000339349322229e-08,
+          "root_mean_square": 4.956946098446604e-08
+        },
+        "integration_waveform_error": {
+          "max_absolute": 6.170518046522133e-08,
+          "mean_absolute": 1.2576082635336093e-08,
+          "root_mean_square": 2.0833740179813216e-08
+        },
+        "output_statistics": {
+          "derivative": {
+            "dc_mean": 0.004270680041175296,
+            "peak_absolute": 0.7173560897039133,
+            "rms": 0.4335194874867227
+          },
+          "direct": {
+            "dc_mean": 0.004270680048292868,
+            "peak_absolute": 0.7173560908995227,
+            "rms": 0.43351948820930464
+          },
+          "integral": {
+            "dc_mean": 0.10348996884276976,
+            "peak_absolute": 0.30329322894765404,
+            "rms": 0.13798844399725563
+          }
+        }
+      }
+    },
+    "white_noise_pcg32_seed999_stream54": {
+      "quadratic": {
+        "derivative_domain_error": {
+          "max_absolute": 3.333649245540471e-09,
+          "mean_absolute": 3.333297532166759e-09,
+          "root_mean_square": 3.3332975330352346e-09
+        },
+        "derivative_waveform_error": {
+          "max_absolute": 3.3335045834803623e-09,
+          "mean_absolute": 3.3333104418320022e-09,
+          "root_mean_square": 3.3333104421036206e-09
+        },
+        "integral_at_zero": 0.0,
+        "integration_domain_error": {
+          "max_absolute": 6.357828776226704e-07,
+          "mean_absolute": 1.5918417769642555e-07,
+          "root_mean_square": 2.4066376517894374e-07
+        },
+        "integration_waveform_error": {
+          "max_absolute": 3.2470705443876646e-07,
+          "mean_absolute": 8.12285541296462e-08,
+          "root_mean_square": 1.2308963090245646e-07
+        },
+        "output_statistics": {
+          "derivative": {
+            "dc_mean": 0.21307808248791654,
+            "peak_absolute": 0.6389329221540008,
+            "rms": 0.2859958120778302
+          },
+          "direct": {
+            "dc_mean": 0.21307807915460608,
+            "peak_absolute": 0.6389329188206435,
+            "rms": 0.2859958095943966
+          },
+          "integral": {
+            "dc_mean": -0.001198379744369234,
+            "peak_absolute": 0.1702403368674253,
+            "rms": 0.06453453949596927
+          }
+        }
+      },
+      "sine": {
+        "derivative_domain_error": {
+          "max_absolute": 1.4025285377528007e-09,
+          "mean_absolute": 7.665370930703791e-10,
+          "root_mean_square": 8.707170147737808e-10
+        },
+        "derivative_waveform_error": {
+          "max_absolute": 1.1948332323541422e-09,
+          "mean_absolute": 6.321810077015347e-10,
+          "root_mean_square": 7.215830060139664e-10
+        },
+        "integral_at_zero": 0.0,
+        "integration_domain_error": {
+          "max_absolute": 1.4613397070206702e-07,
+          "mean_absolute": 3.000339349322229e-08,
+          "root_mean_square": 4.956946098446604e-08
+        },
+        "integration_waveform_error": {
+          "max_absolute": 6.150511638880474e-08,
+          "mean_absolute": 1.251246420562766e-08,
+          "root_mean_square": 2.081520644078761e-08
+        },
+        "output_statistics": {
+          "derivative": {
+            "dc_mean": -0.0017283825379773897,
+            "peak_absolute": 0.7168910845922749,
+            "rms": 0.4329218637118734
+          },
+          "direct": {
+            "dc_mean": -0.0017283825408584393,
+            "peak_absolute": 0.7168910857871063,
+            "rms": 0.43292186443345637
+          },
+          "integral": {
+            "dc_mean": 0.10318255717638025,
+            "peak_absolute": 0.3028147614300066,
+            "rms": 0.13763645299295962
+          }
+        }
+      }
+    }
+  },
+  "parameters": {
+    "audio_processing": "static mapping only; no clamping, normalization, DC removal, or filtering",
+    "differentiation_method": "central difference (G(x+h)-G(x-h))/(2h)",
+    "differentiation_step": 0.0001,
+    "frame_count": 4096,
+    "input_amplitude": 0.8,
+    "input_signals": [
+      "sine_100hz",
+      "sine_5000hz",
+      "triangle_220hz",
+      "sawtooth_220hz",
+      "white_noise_pcg32_seed999_stream54"
+    ],
+    "integration_method": "composite trapezoidal rule per endpoint, integral from 0 to x",
+    "integration_panels_per_endpoint": 512,
+    "sample_rate_hz": 48000,
+    "spectrum_method": "unwindowed real FFT, single-sided amplitude normalized by frame count",
+    "transfer_domain": [
+      -1.0,
+      1.0
+    ],
+    "transfer_points": 2001,
+    "white_noise_generator": "shared PCG32 XSH-RR 64/32, seed=999, stream=54"
+  }
+}

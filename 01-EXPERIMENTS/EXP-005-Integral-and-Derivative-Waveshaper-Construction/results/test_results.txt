@@ -1,0 +1,14 @@
+test_01_analytical_examples_and_integral_anchor (test_exp005.EXP005Tests.test_01_analytical_examples_and_integral_anchor) ... ok
+test_02_trapezoidal_integration_matches_analytical_references (test_exp005.EXP005Tests.test_02_trapezoidal_integration_matches_analytical_references) ... ok
+test_03_central_difference_error_is_measured_against_analytic_derivatives (test_exp005.EXP005Tests.test_03_central_difference_error_is_measured_against_analytic_derivatives) ... ok
+test_04_invalid_numerical_parameters_are_rejected (test_exp005.EXP005Tests.test_04_invalid_numerical_parameters_are_rejected) ... ok
+test_05_outputs_use_identical_input_and_are_not_clamped (test_exp005.EXP005Tests.test_05_outputs_use_identical_input_and_are_not_clamped) ... ok
+test_06_signal_and_spectrum_shapes_are_consistent (test_exp005.EXP005Tests.test_06_signal_and_spectrum_shapes_are_consistent) ... ok
+test_07_documented_synthetic_test_signal_set_is_reproducible (test_exp005.EXP005Tests.test_07_documented_synthetic_test_signal_set_is_reproducible) ... ok
+test_08_analysis_measurements_include_both_numerical_errors (test_exp005.EXP005Tests.test_08_analysis_measurements_include_both_numerical_errors) ... ok
+test_09_runner_generates_plots_measurements_and_repeatable_metadata (test_exp005.EXP005Tests.test_09_runner_generates_plots_measurements_and_repeatable_metadata) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.510s
+
+OK
