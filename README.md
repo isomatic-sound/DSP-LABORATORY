@@ -1,27 +1,32 @@
-# The DSP Laboratory
+# DSP Laboratory
 
-A personal research space for mathematical objects, audio experiments, and digital instruments. The lab connects mathematical exploration to small, testable DSP experiments and preserves successful, unsuccessful, and inconclusive results.
+A research workspace for mathematical objects, audio experiments, digital instruments, and their measured or heard outcomes. The laboratory preserves successful, unsuccessful, and inconclusive work.
 
-## Start here
+## Research approach
 
-- [Research method](00-Laboratory/Research-Method.md)
-- [Experiment index](01-Experiments/README.md)
-- [Experiment template](01-Experiments/Experiment-Template.md)
-- [FS-001: The Four-Cusped Hypocycloid (Astroid)](01-Experiments/FS-001-Astroid.md)
-- [Mathematical reference index](02-Mathematical-References/README.md)
-- [DSP implementation index](03-DSP-Implementations/README.md)
-- [Listening notes index](04-Listening-Notes/README.md)
-- [Archive](05-Archive/README.md)
+Experiments begin with a mathematical definition and a testable question. Hypotheses, established properties, implemented behavior, computational measurements, and listening observations are recorded separately. Code passing tests does not establish a perceptual result; listening notes describe only material actually auditioned.
 
-## Principles
+## Navigate the repository
 
-- Keep experiments small, testable, and documented.
-- Separate hypotheses, established mathematics, implemented behavior, measured results, and listening observations.
-- Never report listening results until listening has actually occurred.
-- Keep code and documentation together; avoid loose prototypes outside this repository.
+- [Master experiment catalog](00-ADMIN/EXPERIMENT-CATALOG.md) — authoritative list, status, and implementation state for every experiment.
+- [Research methodology](00-ADMIN/RESEARCH-METHODOLOGY.md) — evidence and experiment workflow.
+- [Experiment template](00-ADMIN/EXPERIMENT-TEMPLATE.md) — reusable document structure.
+- [Naming conventions](00-ADMIN/NAMING-CONVENTIONS.md) — permanent IDs and the legacy FS migration.
+- [Shared mathematical references](02-SHARED-RESOURCES/MATHEMATICAL-REFERENCES/README.md).
+- [Shared DSP utilities](02-SHARED-RESOURCES/DSP-UTILITIES/README.md).
+- [Archive](03-ARCHIVE/README.md) — inactive scaffolds and archived material.
+- [Changelog](CHANGELOG.md) — repository history.
 
-## Current focus
+## Experiment IDs and layout
 
-FS-001 explores astroid-derived mappings as static waveshapers. The initial design goal is a minimal single-state effect with input gain and parallel dry/wet blend, after the transfer functions are characterized.
+Every experiment has one permanent `EXP-NNN` identifier. Its directory under `01-EXPERIMENTS/` contains its research record, implementation documentation and source where present, tests, fixtures, results, and listening notes. Shared resources belong under `02-SHARED-RESOURCES/`; administrative guidance belongs under `00-ADMIN/`.
 
-See [CHANGELOG.md](CHANGELOG.md) for project history.
+## Start a new experiment
+
+1. Read the methodology and naming conventions.
+2. Assign the next unused `EXP-NNN` ID and create one experiment directory.
+3. Start from the experiment template; record the research question and hypothesis before implementation.
+4. Add code, tests, fixtures, results, and listening notes only as they exist.
+5. Update the master catalog and changelog, keeping implementation, validation, and listening status distinct.
+
+See the [catalog](00-ADMIN/EXPERIMENT-CATALOG.md) for current work. A shared [NumPy dependency manifest](requirements.txt) supports the existing Python references.

@@ -1,17 +1,29 @@
 # Changelog
 
+## 2026-12-06 — Repository reorganized for permanent experiment IDs
+
+- Consolidated experiment status and implementation links in `00-ADMIN/EXPERIMENT-CATALOG.md`.
+- Migrated legacy FS-001 → EXP-002 (Astroid) and FS-002 → EXP-003 (Sliding Vector Magnitude); EXP-001 and EXP-004 retain their IDs.
+- Moved experiment-specific research, implementations, tests, fixtures, and results together; archived the unassigned JUCE signal-generator scaffold.
+- Consolidated PCG32 in shared DSP utilities and merged the identical NumPy dependency manifests; removed redundant indexes after moving their unique information into the catalog.
+
+## 2026-12-05 — EXP-004 Python reference implemented
+
+- Added deterministic chunk selection, Fisher–Yates ordering, sample-preserving assembly, WAV and JSON metadata export, synthetic end-to-end demo, and automated tests.
+- Kept the research record's future-research features out of scope; no listening or subjective results are claimed.
+
 ## 2026-12-05 — EXP-001 Python reference implemented
 
 - Added the seeded PCG32/Fisher–Yates sample permutation, inverse mapping, exact validation, float32 WAV export, and SVG analysis.
 - Recorded checksums, measurements, ten specification checks, and research limitations.
 
-## 2026-12-05 — FS-002 documented
+## 2026-12-05 — Legacy FS-002 documented (now EXP-003)
 
-- Added FS-002, Sliding Vector Magnitude, as a proposed experiment awaiting implementation.
-- Added FS-002 to the experiment index; no implementation, measurements, or listening results are claimed.
+- Added the Sliding Vector Magnitude research proposal under its former FS-002 identifier; the current permanent ID is EXP-003.
+- At that time no implementation, measurements, or listening results were claimed.
 
 ## 2026-12-05 — Laboratory established
 
 - Created the project structure and foundational research documentation.
-- Added reusable experiment template and FS-001 experiment record.
+- Added reusable experiment template and the Astroid experiment record under its former FS-001 identifier; the current permanent ID is EXP-002.
 - Initialized the local Git repository and recorded the foundational baseline.

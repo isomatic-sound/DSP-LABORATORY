@@ -1,0 +1,178 @@
+{
+  "algorithm_version": "1.0.0",
+  "available_chunk_count": 8,
+  "chunk_duration_samples": 400,
+  "experiment_identifier": "EXP-004",
+  "final_playback_order": [
+    {
+      "chunk_id": "demo-tone-a/chunk-000001",
+      "chunk_index": 1,
+      "duration_samples": 400,
+      "recording_id": "demo-tone-a",
+      "source_end_sample_exclusive": 800,
+      "source_file_reference": "demo-tone-a.wav",
+      "source_start_sample": 400
+    },
+    {
+      "chunk_id": "demo-tone-b/chunk-000000",
+      "chunk_index": 0,
+      "duration_samples": 400,
+      "recording_id": "demo-tone-b",
+      "source_end_sample_exclusive": 400,
+      "source_file_reference": "demo-tone-b.wav",
+      "source_start_sample": 0
+    },
+    {
+      "chunk_id": "demo-tone-a/chunk-000003",
+      "chunk_index": 3,
+      "duration_samples": 400,
+      "recording_id": "demo-tone-a",
+      "source_end_sample_exclusive": 1600,
+      "source_file_reference": "demo-tone-a.wav",
+      "source_start_sample": 1200
+    },
+    {
+      "chunk_id": "demo-tone-b/chunk-000003",
+      "chunk_index": 3,
+      "duration_samples": 400,
+      "recording_id": "demo-tone-b",
+      "source_end_sample_exclusive": 1600,
+      "source_file_reference": "demo-tone-b.wav",
+      "source_start_sample": 1200
+    },
+    {
+      "chunk_id": "demo-tone-b/chunk-000002",
+      "chunk_index": 2,
+      "duration_samples": 400,
+      "recording_id": "demo-tone-b",
+      "source_end_sample_exclusive": 1200,
+      "source_file_reference": "demo-tone-b.wav",
+      "source_start_sample": 800
+    },
+    {
+      "chunk_id": "demo-tone-a/chunk-000002",
+      "chunk_index": 2,
+      "duration_samples": 400,
+      "recording_id": "demo-tone-a",
+      "source_end_sample_exclusive": 1200,
+      "source_file_reference": "demo-tone-a.wav",
+      "source_start_sample": 800
+    }
+  ],
+  "output": {
+    "audio_file": "exp004-demo.wav",
+    "channel_count": 2,
+    "duration_samples": 2400,
+    "duration_seconds": 0.3,
+    "encoding": "IEEE float64 WAV",
+    "frame_count": 2400,
+    "sample_rate": 8000,
+    "sha256": "09c42aa24c21d54f6b385a5fcd349690610bf893528bca0b6affaedd8035fdc9"
+  },
+  "parameters": {
+    "chunk_duration_samples": 400,
+    "crossfade": false,
+    "ordering_mode": "descending Fisher-Yates",
+    "selection_count": 6,
+    "selection_mode": "uniform without replacement"
+  },
+  "random_generator": {
+    "name": "PCG32 XSH-RR 64/32",
+    "selection_and_ordering_policy": "One generator instance: partial Fisher-Yates selection first, descending Fisher-Yates playback shuffle second.",
+    "stream": 54
+  },
+  "random_seed": 999,
+  "selected_chunk_identifiers": [
+    "demo-tone-b/chunk-000000",
+    "demo-tone-a/chunk-000003",
+    "demo-tone-b/chunk-000002",
+    "demo-tone-b/chunk-000003",
+    "demo-tone-a/chunk-000001",
+    "demo-tone-a/chunk-000002"
+  ],
+  "selection_count": 6,
+  "selection_order": [
+    {
+      "chunk_id": "demo-tone-b/chunk-000000",
+      "chunk_index": 0,
+      "duration_samples": 400,
+      "recording_id": "demo-tone-b",
+      "source_end_sample_exclusive": 400,
+      "source_file_reference": "demo-tone-b.wav",
+      "source_start_sample": 0
+    },
+    {
+      "chunk_id": "demo-tone-a/chunk-000003",
+      "chunk_index": 3,
+      "duration_samples": 400,
+      "recording_id": "demo-tone-a",
+      "source_end_sample_exclusive": 1600,
+      "source_file_reference": "demo-tone-a.wav",
+      "source_start_sample": 1200
+    },
+    {
+      "chunk_id": "demo-tone-b/chunk-000002",
+      "chunk_index": 2,
+      "duration_samples": 400,
+      "recording_id": "demo-tone-b",
+      "source_end_sample_exclusive": 1200,
+      "source_file_reference": "demo-tone-b.wav",
+      "source_start_sample": 800
+    },
+    {
+      "chunk_id": "demo-tone-b/chunk-000003",
+      "chunk_index": 3,
+      "duration_samples": 400,
+      "recording_id": "demo-tone-b",
+      "source_end_sample_exclusive": 1600,
+      "source_file_reference": "demo-tone-b.wav",
+      "source_start_sample": 1200
+    },
+    {
+      "chunk_id": "demo-tone-a/chunk-000001",
+      "chunk_index": 1,
+      "duration_samples": 400,
+      "recording_id": "demo-tone-a",
+      "source_end_sample_exclusive": 800,
+      "source_file_reference": "demo-tone-a.wav",
+      "source_start_sample": 400
+    },
+    {
+      "chunk_id": "demo-tone-a/chunk-000002",
+      "chunk_index": 2,
+      "duration_samples": 400,
+      "recording_id": "demo-tone-a",
+      "source_end_sample_exclusive": 1200,
+      "source_file_reference": "demo-tone-a.wav",
+      "source_start_sample": 800
+    }
+  ],
+  "source_file_references": [
+    "demo-tone-a.wav",
+    "demo-tone-b.wav"
+  ],
+  "source_recording_manifest": [
+    {
+      "channel_count": 2,
+      "chunk_count": 4,
+      "discarded_trailing_samples": 0,
+      "recording_id": "demo-tone-a",
+      "sample_rate": 8000,
+      "sha256": "3778ed7462274308a0d1c516ed641e8ddd530a7104cb720663d18050ffc184f5",
+      "source_encoding": "IEEE float 64-bit",
+      "source_file_reference": "demo-tone-a.wav",
+      "source_frame_count": 1600
+    },
+    {
+      "channel_count": 2,
+      "chunk_count": 4,
+      "discarded_trailing_samples": 0,
+      "recording_id": "demo-tone-b",
+      "sample_rate": 8000,
+      "sha256": "1ca1e53fb09ebd7f3378fbeb5c7fa6873d1ad5e33e40ec38ceadf9c97c360086",
+      "source_encoding": "IEEE float 64-bit",
+      "source_file_reference": "demo-tone-b.wav",
+      "source_frame_count": 1600
+    }
+  ]
+}

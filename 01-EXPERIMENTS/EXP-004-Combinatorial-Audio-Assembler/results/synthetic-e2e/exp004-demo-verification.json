@@ -1,0 +1,15 @@
+{
+  "alternate_seed": 1000,
+  "alternate_seed_buffer_differs": true,
+  "channel_count": 2,
+  "experiment_identifier": "EXP-004",
+  "frame_count": 2400,
+  "output_metadata": "exp004-demo.json",
+  "output_metadata_sha256": "a75ca800b77ce78a27f1ae18f70bf52ca6a26cdf5b15707bab4e40677ccc3cb0",
+  "output_sample_sha256": "09c42aa24c21d54f6b385a5fcd349690610bf893528bca0b6affaedd8035fdc9",
+  "output_wav": "exp004-demo.wav",
+  "same_seed_buffer_sha256": "2928bbdd448425ba6347b02b6c9abb781e4ca28d8e8826ca0129cdf5a8d084a0",
+  "same_seed_replay_matches": true,
+  "sample_rate": 8000,
+  "synthetic_input_only": true
+}
