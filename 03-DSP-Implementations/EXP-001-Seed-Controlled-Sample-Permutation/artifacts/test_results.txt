@@ -1,0 +1,20 @@
+test_001_permutation_length (test_exp001.EXP001Tests.test_001_permutation_length) ... ok
+test_002_index_range (test_exp001.EXP001Tests.test_002_index_range) ... ok
+test_003_unique_indices (test_exp001.EXP001Tests.test_003_unique_indices) ... ok
+test_004_deterministic_reproducibility (test_exp001.EXP001Tests.test_004_deterministic_reproducibility) ... ok
+test_005_different_seed (test_exp001.EXP001Tests.test_005_different_seed) ... ok
+test_006_exact_sample_preservation (test_exp001.EXP001Tests.test_006_exact_sample_preservation) ... ok
+test_007_statistical_preservation (test_exp001.EXP001Tests.test_007_statistical_preservation) ... ok
+test_008_exact_inverse_reconstruction (test_exp001.EXP001Tests.test_008_exact_inverse_reconstruction) ... ok
+test_009_sequential_identity_values (test_exp001.EXP001Tests.test_009_sequential_identity_values) ... ok
+test_010_edge_lengths (test_exp001.EXP001Tests.test_010_edge_lengths) ... ok
+test_bounded_generation_rejects_incomplete_low_bucket (test_exp001.EXP001Tests.test_bounded_generation_rejects_incomplete_low_bucket) ... ok
+test_canonical_permutation_encoding (test_exp001.EXP001Tests.test_canonical_permutation_encoding) ... ok
+test_empty_and_invalid_bounds (test_exp001.EXP001Tests.test_empty_and_invalid_bounds) ... ok
+test_float32_wav_round_trip (test_exp001.EXP001Tests.test_float32_wav_round_trip) ... ok
+test_pcg32_xsh_rr_reference_vector (test_exp001.EXP001Tests.test_pcg32_xsh_rr_reference_vector) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.255s
+
+OK

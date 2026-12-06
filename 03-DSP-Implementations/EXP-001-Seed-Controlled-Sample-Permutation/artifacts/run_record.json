@@ -1,0 +1,129 @@
+{
+  "AMPLITUDE_MODIFICATION": "NONE",
+  "ANALYSIS_FILE": "analysis.svg",
+  "AUTOCORRELATION_METHOD": "mean-centered, non-circular linear autocorrelation via zero-padded FFT, normalized by lag 0",
+  "BOUNDED_INTEGER_METHOD": "For exclusive bound b, threshold=(2^32 mod b); reject uint32 r while r<threshold; return r mod b. Fisher-Yates uses b=i+1, yielding j in [0,i].",
+  "EXPERIMENT_ID": "EXP-001",
+  "EXPERIMENT_VERSION": "1.0.0",
+  "FILTERING": "NONE",
+  "GENERATED_UTC": "2026-12-06T02:11:11.675788+00:00",
+  "HISTOGRAM_COUNTS_IDENTICAL": true,
+  "INPUT_CHANNELS": 1,
+  "INPUT_CHECKSUM_SHA256": "e5a9ea027d5e8de3fcf7bfa8faa3a6de83d52772366e7bf0f4269d0ad87a2302",
+  "INPUT_FILE": "input_440Hz_1s_float32.wav",
+  "INPUT_LENGTH": 44100,
+  "INPUT_SAMPLE_FORMAT": "IEEE float32",
+  "INTERPOLATION": "NONE",
+  "INVERSE_RECONSTRUCTION": "PASS: exact float32 byte-for-byte",
+  "KNOWN_LIMITATIONS": [
+    "The specification did not supply an input audio file; a deterministic 1-second 440 Hz, amplitude-0.8 float32 sine fixture is used and archived.",
+    "The permutation is single-channel only; stereo and multichannel behavior are outside EXP-001.",
+    "The SVG analysis is a static view; waveform panel shows only the first 100 ms.",
+    "The Python reference implementation is not a real-time audio callback or C++ port."
+  ],
+  "LISTENING_OBSERVATIONS": "Not performed; no listening result is claimed.",
+  "MAX_INPUT": 0.7999997735023499,
+  "MAX_OUTPUT": 0.7999997735023499,
+  "MEAN_INPUT": 4.1246925250472937e-17,
+  "MEAN_OUTPUT": 4.1246925250472937e-17,
+  "MIN_INPUT": -0.7999997735023499,
+  "MIN_OUTPUT": -0.7999997735023499,
+  "NORMALIZATION": "NONE",
+  "ORIGINAL_NORMALIZED_AUTOCORRELATION": {
+    "1": 0.9980356644316846,
+    "10": 0.8098819007727486,
+    "100": 0.9976260146849513,
+    "2": 0.992150552951218,
+    "2048": -0.8715257346723035,
+    "441": -0.8007144918367125
+  },
+  "ORIGINAL_STRONGEST_NON_DC_SPECTRAL_BIN": {
+    "strongest_non_dc_frequency_hz": 440.0,
+    "strongest_non_dc_level_dbfs": -1.9382002694985878
+  },
+  "OUTPUT_CHECKSUM_SHA256": "faa8db910d79bc304f6f2c251bc47efe9617831d6ada9c1681211386948298f0",
+  "OUTPUT_FILE": "permuted_440Hz_1s_float32.wav",
+  "OUTPUT_MAPPING": "permuted[i] = original[permutation[i]]",
+  "PERMUTATION_CHECKSUM_SHA256": "6da28e46a0192f95c925a8b7f3d9274ef94d008b17c5c1b50963efba70b4caa9",
+  "PERMUTATION_ENCODING": "consecutive unsigned 32-bit indices, little-endian",
+  "PERMUTATION_FILE": "permutation_u32le.bin",
+  "PERMUTED_NORMALIZED_AUTOCORRELATION": {
+    "1": 0.009216167518404246,
+    "10": 0.002440837232031839,
+    "100": 0.003158586269795645,
+    "2": -0.0015990107495998706,
+    "2048": 0.0035849552854052193,
+    "441": 0.007877978566772628
+  },
+  "PERMUTED_STRONGEST_NON_DC_SPECTRAL_BIN": {
+    "strongest_non_dc_frequency_hz": 10932.0,
+    "strongest_non_dc_level_dbfs": -35.519038072012684
+  },
+  "PRNG": "PCG32 XSH-RR 64/32",
+  "PRNG_INITIALIZATION": "state=0; increment=(stream<<1)|1; draw once; add seed modulo 2^64; draw once",
+  "PRNG_INITIAL_INCREMENT": 109,
+  "PRNG_MULTIPLIER": 6364136223846793005,
+  "PRNG_OUTPUT": "oldstate; state=(oldstate*6364136223846793005+increment) mod 2^64; xorshifted=(((oldstate>>18)^oldstate)>>27) mod 2^32; rotation=oldstate>>59; output=rotate_right_32(xorshifted,rotation)",
+  "PRNG_STREAM": 54,
+  "RMS_INPUT": 0.565685424341118,
+  "RMS_OUTPUT": 0.565685424341118,
+  "SAMPLE_PRESERVATION": "PASS: exact float32 bit-pattern multiset",
+  "SAMPLE_RATE": 44100,
+  "SEED": 999,
+  "SHUFFLE_ALGORITHM": "Descending Fisher-Yates: initialize A[i]=i; for i=N-1 down to 1, draw j=randbelow(i+1), swap A[i],A[j].",
+  "SPECTRUM_METHOD": "single-sided unwindowed 1-second FFT; amplitude normalized by sample count; displayed in dBFS",
+  "TEST_RESULTS": [
+    {
+      "detail": "length=44100",
+      "id": "TEST-001",
+      "status": "PASS"
+    },
+    {
+      "detail": "all indices in [0, 44100)",
+      "id": "TEST-002",
+      "status": "PASS"
+    },
+    {
+      "detail": "unique_indices=44100",
+      "id": "TEST-003",
+      "status": "PASS"
+    },
+    {
+      "detail": "same seed and stream produced identical arrays",
+      "id": "TEST-004",
+      "status": "PASS"
+    },
+    {
+      "detail": "seed 999 differs from seed 1000",
+      "id": "TEST-005",
+      "status": "PASS"
+    },
+    {
+      "detail": "exact float32 bit-pattern multiset preserved",
+      "id": "TEST-006",
+      "status": "PASS"
+    },
+    {
+      "detail": "min/max/mean/RMS/variance/histogram summary identical",
+      "id": "TEST-007",
+      "status": "PASS"
+    },
+    {
+      "detail": "inverse restored all float32 bytes exactly",
+      "id": "TEST-008",
+      "status": "PASS"
+    },
+    {
+      "detail": "permuted [0..7] retains every value exactly once",
+      "id": "TEST-009",
+      "status": "PASS"
+    },
+    {
+      "detail": "N=0, 1, 2, and 44100 all passed generation and inverse checks",
+      "id": "TEST-010",
+      "status": "PASS"
+    }
+  ],
+  "VARIANCE_INPUT": 0.3199999993119908,
+  "VARIANCE_OUTPUT": 0.3199999993119908
+}
